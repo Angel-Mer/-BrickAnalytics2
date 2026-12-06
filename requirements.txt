@@ -1,0 +1,10 @@
+streamlit
+duckdb
+pandas
+numpy
+scipy
+statsmodels
+plotly
+matplotlib
+seaborn
+scikit-learn

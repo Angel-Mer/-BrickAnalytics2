@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         precio_reventa   R-squared:                       0.978
+Model:                            OLS   Adj. R-squared:                  0.977
+Method:                 Least Squares   F-statistic:                     2860.
+Date:                Sun, 06 Dec 2026   Prob (F-statistic):          1.77e-161
+Time:                        14:42:20   Log-Likelihood:                -1689.3
+No. Observations:                 200   AIC:                             3387.
+Df Residuals:                     196   BIC:                             3400.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const           -4173.6293    301.211    -13.856      0.000   -4767.659   -3579.599
+precio_original     1.5198      0.017     90.629      0.000       1.487       1.553
+antiguedad        303.9658     35.139      8.650      0.000     234.667     373.265
+retirado         3214.3011    172.114     18.675      0.000    2874.868    3553.734
+==============================================================================
+Omnibus:                        8.345   Durbin-Watson:                   1.690
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):               13.057
+Skew:                           0.203   Prob(JB):                      0.00146
+Kurtosis:                       4.184   Cond. No.                     3.95e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 3.95e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.
