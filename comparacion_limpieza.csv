@@ -1,0 +1,6 @@
+Variable,Minimo antes,Minimo despues,Maximo antes,Maximo despues,Media antes,Media despues,Registros modificados
+piezas,410.0,410.0,10001.0,9213.5,4133.52,4102.02,8
+antiguedad,2.0,2.0,12.0,11.5,5.76,5.74,8
+precio_original,875.22,875.22,21417.79,19760.62375,8932.6399,8875.39395,8
+precio_reventa,1110.74,1110.74,35615.22,29582.58125,13322.501049999999,13155.239075000001,12
+rentabilidad,-0.8,-0.8,101.11,101.11,49.31229999999999,49.31229999999999,0

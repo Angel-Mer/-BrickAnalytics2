@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         precio_reventa   R-squared:                       0.931
+Model:                            OLS   Adj. R-squared:                  0.931
+Method:                 Least Squares   F-statistic:                     2674.
+Date:                Sun, 06 Dec 2026   Prob (F-statistic):          5.92e-117
+Time:                        17:07:26   Log-Likelihood:                -1802.0
+No. Observations:                 200   AIC:                             3608.
+Df Residuals:                     198   BIC:                             3615.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const            -166.1305    296.371     -0.561      0.576    -750.580     418.319
+precio_original     1.5100      0.029     51.715      0.000       1.452       1.568
+==============================================================================
+Omnibus:                        9.126   Durbin-Watson:                   1.559
+Prob(Omnibus):                  0.010   Jarque-Bera (JB):                9.579
+Skew:                          -0.423   Prob(JB):                      0.00831
+Kurtosis:                       3.659   Cond. No.                     2.14e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 2.14e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.
